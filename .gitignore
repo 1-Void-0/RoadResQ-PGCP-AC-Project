@@ -1,4 +1,7 @@
+
+# =========================
 # Java
+# =========================
 *.class
 *.log
 *.ctxt
@@ -13,34 +16,48 @@ target/
 *.war
 *.nar
 *.ear
+
+# Archives
 *.zip
 *.tar.gz
 *.rar
 
-# React / Node
+# =========================
+# React / Node.js
+# =========================
 node_modules/
 dist/
 build/
 .npm/
 
+# =========================
 # Environment variables
+# =========================
 .env
 .env.*
 !.env.example
 
+# =========================
 # IntelliJ IDEA
+# =========================
 .idea/
 *.iml
 
-# Eclipse (if needed by teammates)
+# =========================
+# Eclipse
+# =========================
 .classpath
 .project
 .settings/
 
-# OS
+# =========================
+# Operating System
+# =========================
 .DS_Store
 Thumbs.db
 
+# =========================
 # Temporary files
+# =========================
 *.tmp
 *.swp
